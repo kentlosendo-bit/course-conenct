@@ -1,0 +1,95 @@
+.approval-page {
+  font-family: "Poppins", sans-serif;
+  padding: 2rem;
+  background-color: #f9faf9;
+  min-height: 100vh;
+}
+
+.approval-page h2 {
+  color: #2b8a3e;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.no-pending {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.post-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.post-card h3 {
+  color: #2b8a3e;
+  margin-bottom: 0.5rem;
+}
+
+.post-card p {
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.post-meta {
+  font-size: 0.85rem;
+  color: #666;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.post-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+}
+
+.approve-btn {
+  background-color: #2b8a3e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reject-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.approve-btn:hover {
+  background-color: #37b24d;
+}
+
+.reject-btn:hover {
+  background-color: #c0392b;
+}
+
+.post-video {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 8px;
+}
